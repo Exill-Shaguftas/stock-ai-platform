@@ -1,0 +1,10 @@
+# --- Milestone 1: foundational only ---
+# Libraries for ingestion (yfinance, pandas), dbt, ML (xgboost, prophet) etc.
+# will be added in their respective phases so each install stays scoped and testable.
+
+python-dotenv==1.0.1
+pyyaml==6.0.2
+
+# --- Dev tooling (optional but recommended) ---
+black==24.10.0
+ruff==0.8.4
