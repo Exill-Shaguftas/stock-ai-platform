@@ -76,6 +76,12 @@ behind tool choices (e.g. Databricks Free Edition instead of Snowflake trial)._
 - **ML:** XGBoost, Prophet, scikit-learn
 - **LLM:** Groq / Gemini API (free tier)
 
+Status:
+- ✅ Milestone 1
+- ✅ Milestone 2
+- ✅ Milestone 3
+- 🚧 Milestone 4 - Data Ingestion
+
 ## License
 
 TBD
