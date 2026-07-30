@@ -1,0 +1,40 @@
+project:
+  name: stock-ai-platform
+  environment: local
+
+source:
+  provider: yfinance
+  timezone: Asia/Kolkata
+
+historical_load:
+  mode: financial_years
+  years: 2
+
+incremental_load:
+  frequency: daily
+  lookback_days: 1
+
+storage:
+  format: parquet
+
+  bronze_path: data/bronze
+  bronze_file_name: market_data.parquet
+  silver_path: data/silver
+  gold_path: data/gold
+  manifest_path: ./data/manifests
+  manifest_file_name: ingestion_manifest.parquet
+
+manifest:
+  enabled: true
+  path: data/manifests
+
+validation:
+  allow_negative_volume: false
+  allow_missing_prices: false
+
+logging:
+  level: INFO
+
+pipeline:
+  version: "1.0.0"
+  source_system: "Yahoo Finance"
